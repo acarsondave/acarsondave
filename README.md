@@ -1,4 +1,4 @@
-<a href="https://github.com/acarsondave"><img src="assets/hero.svg" alt="David Uche. Mobile and product engineer in Lagos. 7+ years." width="100%" /></a>
+<a href="https://github.com/acarsondave"><img src="assets/hero.svg" alt="David Uche. Fullstack mobile engineer" width="100%" /></a>
 
 <p align="center">
   <a href="https://linkedin.com/in/uche-chimdindu-david"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>&nbsp;
