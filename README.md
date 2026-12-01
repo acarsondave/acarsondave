@@ -2,18 +2,18 @@
 
 **Software Engineer, Mobile & Full Stack**
 
-I build mobile apps and the cloud services behind them, through to App Store and Google Play release. Currently Lead Mobile Engineer at **Moneque**.
+I build mobile apps and the cloud services behind them, through to App Store and Google Play release. Currently Mobile & Full Stack Engineer at **Moneque**.
 
 [Portfolio](https://acarsondave.github.io) · [LinkedIn](https://linkedin.com/in/uche-chimdindu-david) · [CV (PDF)](https://acarsondave.github.io/cv/David-Uche-CV.pdf) · [Email](mailto:acarsondev@gmail.com)
 
 ## Now
 
-**Moneque** (Jul 2026 to present). Lead Mobile Engineer. A fintech wallet for iOS and Android: bank transfers, bill payments, USD virtual cards and identity verification. Flutter app, TypeScript and Hono API on Cloudflare Workers.
+**Moneque** (Jul 2026 to present). Mobile & Full Stack Engineer. A fintech wallet for iOS and Android: bank transfers, bill payments, USD virtual cards and identity verification. Flutter app, TypeScript and Hono API on Cloudflare Workers.
 
 ## Projects
 
-- **[Pingcharm](https://apps.apple.com/us/app/pingcharm-rizz-reply/id6759834337)**: AI reply assistant with a native iOS keyboard extension and on-device OCR. React Native, Swift. Rated 5.0 on the US App Store.
-- **[RealtyConnect](https://acarsondave.github.io)**: bilingual property app and admin portal for Hong Kong brokerages (client project). Flutter, React, Cloudflare Workers. Listings 92% faster for Asia-Pacific users.
+- **[Pingcharm](https://apps.apple.com/us/app/pingcharm-rizz-reply/id6759834337)**: AI reply assistant with a native iOS keyboard extension and on-device OCR. React Native, Swift.
+- **RealtyConnect**: bilingual property app and admin portal for a Hong Kong proptech (private client project). Flutter, React, Cloudflare Workers. Cut listing latency 92% at p50 (535 ms to 43 ms).
 - **[MiniRec](https://minirecc.com)**: matches prospective students with university programs. Next.js, LangChain, BullMQ, Redis.
 - **Foldbooth**: event camera app where guests join a shared album by QR code. Flutter, Swift, Cloudflare Workers.
 
