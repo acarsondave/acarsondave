@@ -1,4 +1,4 @@
-<a href="https://github.com/acarsondave"><img src="assets/hero.svg" alt="David Uche. Fullstack mobile engineer" width="100%" /></a>
+<a href="https://github.com/acarsondave"><img src="assets/hero.svg" alt="David Uche. Fullstack Mobile Engineer. Lagos, Nigeria." width="100%" /></a>
 
 <p align="center">
   <a href="https://linkedin.com/in/uche-chimdindu-david"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>&nbsp;
@@ -6,7 +6,7 @@
   <a href="david-uche-resume.pdf"><img src="assets/btn-resume.svg" height="46" alt="Résumé (PDF)" /></a>
 </p>
 
-I build mobile apps and the backends behind them, and usually own the whole product: API, payments, the app and the store release. I lead mobile at **Moneque** and run **ACARSON LLC**, a small US company that ships my own apps.
+I build mobile apps and the backends behind them, from the API and payments through to the App Store and Google Play release. I'm the Mobile & Full Stack Engineer at **Moneque**.
 
 <br />
 
